@@ -1,0 +1,10 @@
+/**
+ * JWT Payload Interface
+ * Defines the structure of the JWT payload used in authentication
+ */
+export type TJwtPayload = {
+  id: number
+  email: string
+  phone: string
+  role: string
+}
