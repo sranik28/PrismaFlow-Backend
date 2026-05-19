@@ -1,4 +1,4 @@
-# doorly-server
+# Shahriar-server
 
 To install dependencies:
 
